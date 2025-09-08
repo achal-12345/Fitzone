@@ -1,0 +1,237 @@
+.join-section {
+    position: relative;
+    background: url('../Images/banner_bg.png') no-repeat center center/cover;
+    height: 100vh;
+    color: white;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .join-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+  }
+  .join-content {
+    position: relative;
+    z-index: 2
+  }
+  .join-title {
+    font-size: 4rem;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+  .join-tagline {
+    font-size: 1.5rem;
+    margin-top: 10px;
+  }
+  .features-section {
+    padding: 50px 0;
+    background-color: #f9f9f9;
+  }
+  .feature-item {
+    text-align: center;
+    padding: 20px;
+  }
+  .feature-icon {
+    background-color: #ff5e57;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 15px;
+  }
+  .feature-title {
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  .feature-text {
+    font-size: 14px;
+    color: #777;
+  }
+  .center-image img {
+    max-width: 100%;
+    height: auto;
+  }
+  .excuses-section {
+    padding: 50px 0;
+    background-color: #f9f9f9;
+    position: absolute;
+  } 
+  #img1{
+    position: relative;
+    top: 10px;
+  }
+  #img2{
+    position: absolute;
+    top: 200px;
+    left: 30%;
+    height: 60%;
+  }
+  .play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #ff5e57;
+    color: white;
+    border: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 24px;
+  }
+.read-more-btn {
+    background-color: #ff5e57;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    text-decoration: none;
+  }
+  .read-more-btn:hover {
+    background-color: #e24e4b;
+    color: white;
+  }
+  .section-title {
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  .section-title h2 {
+    font-weight: bold;
+  }
+  .section-title p {
+    color: #777;
+  }
+  .image-row img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+  }
+  .testimonial-section {
+    background-color: #f9f9f9;
+    padding: 50px 0;
+  
+  }
+  .testimonial-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  .testimonial-image img {
+    width: 100%;
+    height: auto;
+  }
+  .testimonial-text h5 {
+    font-weight: bold;
+  
+  }
+  .testimonial-text p {
+    color: #555;
+    line-height: 50px;
+  }
+  .testimonial-rating i {
+    color: #f4b400;
+  }
+  .pagination-dots {
+    text-align: center;
+    margin-top: 20px;
+  }
+  .pagination-dots span {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    margin: 0 5px;
+    border-radius: 50%;
+    background-color: #ccc;
+    cursor: pointer;
+  }
+  .pagination-dots .active {
+    background-color: #f4b400;
+  }
+  body {
+    background-color: #222;
+    color: #fff;
+  }
+  .bmi-section {
+    background: url('../Images/calculate_bg.png') no-repeat center center;
+    background-size: cover;
+    padding: 60px 0;
+  }
+  .bmi-card {
+    background: rgba(0, 0, 0, 0.8);
+    padding: 20px;
+    border-radius: 8px;
+  
+  }
+  .btn-primary {
+    background-color: #ff5722;
+    border: none;
+  }
+  body {
+    background-color: #f8f9fa;
+  }
+  .subscribe-section {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #ffffff;
+    /* border-radius: 8px; */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+  .subscribe-section h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+  }
+  .subscribe-section p {
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+  .subscribe-section input[type="email"] {
+    max-width: 400px;
+    margin-bottom: 10px;
+  }
+  .subscribe-section button {
+    background: linear-gradient(to right, #ff7e5f, #feb47b);
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+  }
+  .subscribe-section button:hover {
+    background: linear-gradient(to right, #feb47b, #ff7e5f);
+  }
+  .footer {
+    background-color: #222;
+    color: #fff;
+  }
+  .footer h5 {
+    font-weight: bold;
+  }
+  .footer a {
+    color: #fff;
+    text-decoration: none;
+  }
+  .footer a:hover {
+    color: #ff6f61;
+  }
+  .social-icons a {
+    font-size: 20px;
+  }
+  .footer .text-muted {
+    font-size: 14px;
+  }
